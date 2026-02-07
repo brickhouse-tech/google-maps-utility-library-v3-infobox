@@ -1,19 +1,30 @@
-*/*.iml
-*.iml
-.idea
-*/log/*
-log/
-logs/
-tmp/
-.log
-#OSX
-.DS_Store
-nohup.out
-
-*.xml
-coverage/
+# Dependencies
 node_modules/
-build/
-npm-debug.log
-bower_components/
-.versions
+
+# Build output
+dist/
+
+# Coverage
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Lock files (optional - some projects prefer to commit these)
+# package-lock.json
+
+# Environment
+.env
+.env.local
